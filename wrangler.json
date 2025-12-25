@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "d1-template",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "58aaae4d-74fc-4ab4-8fb9-45c4bd61f334",
+			"database_name": "data_tool"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
